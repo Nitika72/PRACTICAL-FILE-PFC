@@ -1,0 +1,41 @@
+/*
+Write a program to delete an element from a specified position in an array.
+*/
+
+#include <stdio.h>
+
+int main()
+{
+    int a[50], n, pos, i;
+
+    printf("Enter number of elements: ");
+    scanf("%d",&n);
+
+    printf("Enter elements:\n");
+    for(i=0;i<n;i++)
+        scanf("%d",&a[i]);
+
+    printf("Enter position to delete: ");
+    scanf("%d",&pos);
+
+    for(i=pos-1;i<n-1;i++)
+        a[i]=a[i+1];
+
+    n--;
+
+    printf("Array after deletion:\n");
+    for(i=0;i<n;i++)
+        printf("%d ",a[i]);
+
+    return 0;
+}
+
+/*
+OUTPUT:
+Enter number of elements: 5
+Enter elements:
+10 20 30 40 50
+Enter position to delete: 3
+Array after deletion:
+10 20 40 50
+*/
